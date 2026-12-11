@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 
 <html>
-
+<head>
 <title>MY PERSONAL CV</title>
+<link rel="stylesheet" href="style.css"></head>
 
 
-
-<body bgcolor="yellow">
+<body>
 <nav>
 <a href="hobbies.html">hobbies</a><br>
 <a href="experience.html">experience</a><br>
@@ -26,29 +26,34 @@
 <p>Email: omondiariel@gmail.com</p>
 <p>Location: Kisii(KENYA)</p>
 
-<a href="mail to:omondiariel@gmail.com">Email me</a>
+<a href="mailto:omondiariel@gmail.com">Email me</a>
 <hr>
 <h3>Contact form</h3>
-<form>
+<form id="contactForm">
 <label>Enter your name</label><br>
-<input type="text" name="name">
+<input type="text"  id="name" >
 
 <br>
 <label>Email address</label><br>
-<input type="email" name="email">
+<input type="email" id="email"
 
 <br>
 <label>Message subject</label><br>
-<input type="text" name="name">
+<input type="text" id="subject">
 
 <br>
 <label>Enter your message</label><br>
-<textarea name="message" rows="4" cols="20"></textarea>
+<textarea id="message" rows="4" cols="20" ></textarea>
 <br>
 <input type="checkbox" name="copy"><br>
 Email a copy of this message to your own address<br>
 <br>
-<button style="background-color: green;" type="submit">Send</button>
+<button type="submit">Send</button>
+<br>
+<input type="checkbox" id="copy">
+<p id="errorMessage"></p>
+<p id="successMessage"></p>
+Email a copy of this message to your own address
 
 
 </form>
@@ -64,7 +69,7 @@ Email a copy of this message to your own address<br>
 
 <footer style="color: green;">&copy;2026 ARIEL OMONDI. All Rights Reserved</footer>
 
-
+<script src="script.js"></script>
 
 
 </body>
